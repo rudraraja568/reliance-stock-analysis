@@ -28,4 +28,7 @@ Excel (descriptive statistics, forecasting, regression) · Python (cleaning, tim
 - SES and Holt's error figures in the report (RMSE 1,598 and 15,985) look inconsistent with the charts; re-checking them gives much smaller errors. Treat the naïve and moving-average results as the reliable comparison.
 
 ## Files
-`report/` PDF report · `slides/` presentation · `data/` CSV (Python) and Excel (Tableau) data
+- `Reliance_Stock_Analysis_Report.pdf` – full project report
+- `Reliance-Industries-Stock-Analysis-2020-2025.pptx` – presentation
+- `Reliance_Stock_Data_Python.csv` – price data used in Python
+- `Reliance_Stock_Data_For_Tableau.xlsx` – price data used in Tableau
