@@ -6,8 +6,7 @@ Course project – Financial Analytics (FIN306), Chanakya University.
 Study Reliance Industries' daily share price trend and compare simple forecasting methods.
 
 ## Data
-1,240 daily observations, 25 Nov 2020 – 25 Nov 2025 (Date, Price, Open, High, Low, Volume, Change %). Source: *(add source, e.g. a public historical-prices website)*.
-
+1,240 daily observations, 25 Nov 2020 – 25 Nov 2025 (Date, Price, Open, High, Low, Volume, Change %).
 ## Tools
 Excel (descriptive statistics, forecasting, regression) · Python (cleaning, time-series plots) · Tableau (dashboard)
 
